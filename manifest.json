@@ -1,0 +1,15 @@
+{
+  "name": "OMNITOOL — Central Multifuncional",
+  "short_name": "OMNITOOL",
+  "description": "Central multifuncional digital, híbrida e expansível.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b16",
+  "theme_color": "#090b16",
+  "icons": [
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

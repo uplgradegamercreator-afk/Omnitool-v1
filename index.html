@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="OMNITOOL — central multifuncional digital.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>OMNITOOL</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="OMNITOOL início">
+        <span class="brand-mark">◒</span>
+        <span><strong>OMNI<span>TOOL</span></strong><small>CONTROL CENTER</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="status-dot" title="Interface pronta"></span>
+        <button class="icon-btn" id="installBtn" hidden aria-label="Instalar aplicativo">⇩</button>
+        <button class="icon-btn" id="settingsBtn" aria-label="Configurações">⚙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">DIGITAL ENVIRONMENT <span>• V1.0</span></p>
+          <h1>Seu mundo.<br><em>Suas ferramentas.</em></h1>
+          <p class="muted">Uma central para organizar, calcular, acompanhar e criar.</p>
+          <div class="hero-meta"><span class="live-pulse"></span> SISTEMA OPERACIONAL</div>
+        </div>
+        <div class="orb-wrap" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orb">✦</div><div class="moon">◔</div>
+        </div>
+      </section>
+
+      <section class="quick-stats">
+        <article class="stat panel"><span>HORÁRIO LOCAL</span><strong id="miniClock">--:--:--</strong><small id="todayDate">Carregando data…</small></article>
+        <article class="stat panel"><span>FERRAMENTAS</span><strong id="toolCount">08</strong><small>disponíveis nesta versão</small></article>
+      </section>
+
+      <section class="section-head">
+        <div><p class="eyebrow">SEU PAINEL</p><h2>Ferramentas</h2></div>
+        <button class="text-btn" id="showAllBtn">Ver todas <span>↗</span></button>
+      </section>
+
+      <label class="search panel">
+        <span>⌕</span><input id="searchInput" type="search" placeholder="Pesquisar ferramenta…" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="category-row" id="categoryRow">
+        <button class="chip active" data-category="all">Todas</button>
+        <button class="chip" data-category="time">Tempo</button>
+        <button class="chip" data-category="utility">Utilidades</button>
+        <button class="chip" data-category="organize">Organização</button>
+      </div>
+
+      <section class="tool-grid" id="toolGrid" aria-live="polite"></section>
+
+      <section class="workspace panel" id="workspace">
+        <div class="workspace-empty">
+          <div class="empty-symbol">✧</div>
+          <h3>Escolha uma ferramenta</h3>
+          <p class="muted">Toque em um cartão acima para abrir seu módulo aqui.</p>
+        </div>
+      </section>
+
+      <section class="section-head extra-head">
+        <div><p class="eyebrow">PRÓXIMAS EXPANSÕES</p><h2>Em desenvolvimento</h2></div>
+      </section>
+      <div class="coming-grid">
+        <div class="coming panel"><span>⌁</span><b>Conectividade</b><small>Diagnóstico de rede e consulta online</small></div>
+        <div class="coming panel"><span>♫</span><b>Multimídia</b><small>Player e ferramentas de áudio</small></div>
+        <div class="coming panel"><span>文</span><b>Idiomas</b><small>Tradutor e vocabulário</small></div>
+        <div class="coming panel"><span>✧</span><b>Inteligência</b><small>Assistente e pesquisa inteligente</small></div>
+      </div>
+    </main>
+
+    <footer><span>OMNITOOL <b>V1.0</b></span><span>FEITO PARA EXPANDIR <i>◆</i></span></footer>
+  </div>
+
+  <dialog id="settingsDialog" class="modal">
+    <form method="dialog">
+      <div class="modal-head"><div><p class="eyebrow">PERSONALIZAÇÃO</p><h2>Configurações</h2></div><button class="close-btn" aria-label="Fechar">×</button></div>
+      <label class="setting-row"><span><b>Efeitos visuais</b><small>Animações holográficas</small></span><input id="effectsToggle" type="checkbox" checked></label>
+      <label class="setting-row"><span><b>Vibração do temporizador</b><small>Quando suportada pelo dispositivo</small></span><input id="vibrateToggle" type="checkbox" checked></label>
+      <button class="primary-btn full" value="close">Concluído</button>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
